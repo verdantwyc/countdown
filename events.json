@@ -1,13 +1,5 @@
 [ 
   {
-    "name": "搜狐关注流舞蹈盛典",
-    "type": "PERFORMANCE",
-    "date": "2026-11-28",
-    "time": "",
-    "isTimeUncertain": true,
-    "location": "北京"
-  },
-  {
     "name": "音乐剧四大美女・南京场",
     "type": "MUSICAL",
     "date": "2026-12-05",
@@ -27,6 +19,14 @@
     "name": "南京见面会",
     "type": "FAN_MEETING",
     "date": "2026-12-06",
+    "time": "14:00",
+    "isTimeUncertain": false,
+    "location": "颂庭酒店一楼·云境厅"
+  },
+  {
+    "name": "苏州见面会",
+    "type": "FAN_MEETING",
+    "date": "2026-12-27",
     "time": "",
     "isTimeUncertain": true,
     "location": "待确认"
